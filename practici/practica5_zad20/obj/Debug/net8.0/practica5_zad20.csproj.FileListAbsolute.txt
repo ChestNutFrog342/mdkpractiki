@@ -1,0 +1,14 @@
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\bin\Debug\net8.0\practica5_zad20.exe
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\bin\Debug\net8.0\practica5_zad20.deps.json
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\bin\Debug\net8.0\practica5_zad20.runtimeconfig.json
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\bin\Debug\net8.0\practica5_zad20.dll
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\bin\Debug\net8.0\practica5_zad20.pdb
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\practica5_zad20.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\practica5_zad20.AssemblyInfoInputs.cache
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\practica5_zad20.AssemblyInfo.cs
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\practica5_zad20.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\practica5_zad20.dll
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\refint\practica5_zad20.dll
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\practica5_zad20.pdb
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\practica5_zad20.genruntimeconfig.cache
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practica5_zad20\obj\Debug\net8.0\ref\practica5_zad20.dll

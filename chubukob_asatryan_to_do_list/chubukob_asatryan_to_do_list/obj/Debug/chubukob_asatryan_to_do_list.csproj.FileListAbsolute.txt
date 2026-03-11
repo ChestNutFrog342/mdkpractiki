@@ -1,0 +1,14 @@
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\bin\Debug\chubukob_asatryan_to_do_list.exe.config
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\bin\Debug\chubukob_asatryan_to_do_list.exe
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\bin\Debug\chubukob_asatryan_to_do_list.pdb
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\chubukob_asatryan_to_do_list.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\MainWindow.baml
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\MainWindow.g.cs
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\App.g.cs
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\chubukob_asatryan_to_do_list_MarkupCompile.cache
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\chubukob_asatryan_to_do_list.g.resources
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\chubukob_asatryan_to_do_list.Properties.Resources.resources
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\chubukob_asatryan_to_do_list.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\chubukob_asatryan_to_do_list.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\chubukob_asatryan_to_do_list.exe
+C:\Users\Пользователь\Desktop\ИС-21\qweqweqwe\chubukob_asatryan_to_do_list\chubukob_asatryan_to_do_list\obj\Debug\chubukob_asatryan_to_do_list.pdb

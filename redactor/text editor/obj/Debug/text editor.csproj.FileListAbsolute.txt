@@ -1,0 +1,15 @@
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\bin\Debug\text editor.exe.config
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\bin\Debug\text editor.exe
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\bin\Debug\text editor.pdb
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text editor.csproj.AssemblyReference.cache
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\MainWindow.baml
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\MainWindow.g.cs
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\App.g.cs
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text editor_MarkupCompile.cache
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text editor.g.resources
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text_editor.Properties.Resources.resources
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text editor.csproj.GenerateResource.cache
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text editor.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text editor.exe
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text editor.pdb
+C:\Users\Пользователь\source\repos\PrCos\Pr3-Zd2(33)\text editor\text editor\obj\Debug\text editor.exe.config

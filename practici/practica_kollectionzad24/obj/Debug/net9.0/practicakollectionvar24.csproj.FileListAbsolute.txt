@@ -1,0 +1,14 @@
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\bin\Debug\net9.0\practicakollectionvar24.exe
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\bin\Debug\net9.0\practicakollectionvar24.deps.json
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\bin\Debug\net9.0\practicakollectionvar24.runtimeconfig.json
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\bin\Debug\net9.0\practicakollectionvar24.dll
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\bin\Debug\net9.0\practicakollectionvar24.pdb
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\practicakollectionvar24.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\practicakollectionvar24.AssemblyInfoInputs.cache
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\practicakollectionvar24.AssemblyInfo.cs
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\practicakollectionvar24.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\practicakollectionvar24.dll
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\refint\practicakollectionvar24.dll
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\practicakollectionvar24.pdb
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\practicakollectionvar24.genruntimeconfig.cache
+C:\Users\Пользователь\source\repos\Chubukow_andonyan\practicakollectionvar24\obj\Debug\net9.0\ref\practicakollectionvar24.dll
